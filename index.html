@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SwarmPlay: your PC, like a console</title>
-<meta name="description" content="SwarmPlay is a console-style home screen for Linux. PS5, PS4 and PC games in one place, played from the sofa with a controller.">
+<meta name="description" content="SwarmPlay is a console-style home screen for Linux. PS5, PS4 and PC games in one place, played from the sofa with a controller, or on your phone.">
 <meta name="theme-color" content="#06102e">
 <link rel="canonical" href="https://swarmplayhq.github.io/">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SwarmPlay">
 <meta property="og:title" content="SwarmPlay: your PC, like a console">
-<meta property="og:description" content="PS5, PS4 and PC games on Linux, from the sofa, with a controller.">
+<meta property="og:description" content="PS5, PS4 and PC games on Linux, from the sofa with a controller, or on your phone.">
 <meta property="og:url" content="https://swarmplayhq.github.io/">
 <meta property="og:image" content="https://swarmplayhq.github.io/assets/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -39,7 +39,7 @@
     </a>
     <div class="links">
       <a href="#home">Features</a>
-      <a href="#soon">Coming soon</a>
+      <a href="#link">Remote play</a>
       <a href="#get">Install</a>
       <a href="#faq">Questions</a>
       <a href="https://github.com/swarmplayhq/swarmplay" rel="noopener">GitHub</a>
@@ -58,7 +58,7 @@
     <div class="hero-text">
       <p class="kicker reveal">For Linux</p>
       <h1 class="disp reveal">Your PC,<br>like a console.</h1>
-      <p class="lead reveal">SwarmPlay is a home screen for your games. PS5, PS4 and PC games in one place, each with its own art and trailer, played from the sofa with a controller.</p>
+      <p class="lead reveal">SwarmPlay is a home screen for your games. PS5, PS4 and PC games in one place, each with its own art and trailer, played from the sofa with a controller, or on your phone.</p>
       <div class="cta reveal">
         <a class="btn btn-white" href="#get">
           <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.8v14.4a.8.8 0 0 0 1.2.7l11.3-7.2a.8.8 0 0 0 0-1.4L8.2 4.1A.8.8 0 0 0 7 4.8z"/></svg>
@@ -69,11 +69,11 @@
           Source code
         </a>
       </div>
-      <p class="meta reveal">Version <span data-version>1.32.1</span> · <a href="https://github.com/swarmplayhq/swarmplay/releases" rel="noopener">what's new</a></p>
+      <p class="meta reveal">Version <span data-version>1.51.0</span> · <a href="https://github.com/swarmplayhq/swarmplay/releases" rel="noopener">what's new</a></p>
     </div>
     <figure class="hero-shot reveal">
       <button class="shot" type="button" data-zoom aria-label="Enlarge: the Home screen">
-        <img src="assets/shots/home.webp" width="1600" height="900" alt="SwarmPlay's Home screen: a row of games across the top, Balatro chosen and bigger, with its background art, logo, a Play button and its activity cards.">
+        <img src="assets/shots/home.webp" width="1600" height="900" alt="SwarmPlay's Home screen: Games and Media at the top left, a row of games, Hades II chosen and bigger, with its background art, logo, a Play button and its Game Hub cards.">
       </button>
     </figure>
   </div>
@@ -88,12 +88,12 @@
 
   <article class="feature reveal">
     <div class="f-text">
-      <p class="kicker">Welcome</p>
-      <h3 class="disp">Everything at a glance.</h3>
-      <p>Your controller, the free space, what's downloading and whether an update is ready, all before you pick a game. Then your games follow across the top, newest first.</p>
+      <p class="kicker">Start</p>
+      <h3 class="disp">Press the button.</h3>
+      <p>SwarmPlay powers on with its own logo and chime, waits for your controller and asks who's playing. Everyone gets their own hours and their own Home, which opens on the game they played last.</p>
     </div>
-    <button class="shot" type="button" data-zoom aria-label="Enlarge: the Welcome tile">
-      <img src="assets/shots/welcome.webp" width="1600" height="900" loading="lazy" alt="The Welcome tile, with cards for controller, storage, downloads, new games, your games and updates.">
+    <button class="shot" type="button" data-zoom aria-label="Enlarge: who's playing">
+      <img src="assets/shots/start.webp" width="1600" height="900" loading="lazy" alt="Welcome back to SwarmPlay. Who's using this controller? Two users, Alex and Sam, and Add user.">
     </button>
   </article>
 
@@ -101,43 +101,65 @@
     <div class="f-text">
       <p class="kicker">Game Hub</p>
       <h3 class="disp">You know before you press Play.</h3>
-      <p>Every game gets its own page: how well it runs, which versions you have, trailers and screenshots, its size and where its files are.</p>
+      <p>Every game gets its own page: your time in it, your captures, its files, its releases, and trailers and screenshots.</p>
     </div>
     <button class="shot" type="button" data-zoom aria-label="Enlarge: a Game Hub">
-      <img src="assets/shots/hub.webp" width="1600" height="900" loading="lazy" alt="Balatro's Game Hub: its logo, genres, a Play button and a row of screenshots.">
+      <img src="assets/shots/hub.webp" width="1600" height="900" loading="lazy" alt="Hades II's Game Hub: its logo, a Play button, and Activity cards for play time, captures and game files.">
     </button>
   </article>
 
   <article class="feature reveal">
     <div class="f-text">
-      <p class="kicker">Game Library and Store</p>
-      <h3 class="disp">PS5, PS4 and PC, in one place.</h3>
-      <p>Your Game Library holds what's installed and what's on its way. The Store helps you discover new games and browse the rest, sorted and filtered from one panel. PS5 games run on KytyPS5 and PS4 games on shadPS4, which SwarmPlay installs and keeps up to date for you. PC games run natively, or with Wine and Proton.</p>
+      <p class="kicker">In game</p>
+      <h3 class="disp">Press PS in any game.</h3>
+      <p>Press Play and the game's art fills the screen while it starts. Games play full screen in Gamescope, and the PS button brings up a console's panel over them: back to the game, close it, notifications, sound, microphone and an FPS counter.</p>
     </div>
-    <button class="shot" type="button" data-zoom aria-label="Enlarge: the Game Library">
-      <img src="assets/shots/game-library.webp" width="1600" height="900" loading="lazy" alt="The Game Library on Installed: covers of Balatro, Baldur's Gate 3, Celeste, Cyberpunk 2077, Dead Cells, Hades II, Hollow Knight Silksong, Outer Wilds, Stardew Valley and Terraria.">
+    <button class="shot" type="button" data-zoom aria-label="Enlarge: the in-game panel">
+      <img src="assets/shots/overlay.webp" width="1600" height="900" loading="lazy" alt="Hades II in play, with SwarmPlay's panel at the bottom: Back to game, Close game, Activity, Downloads and Create cards, and Home, Notifications, Sound, Microphone, FPS, Settings and Power buttons.">
     </button>
   </article>
 
   <article class="feature flip reveal">
     <div class="f-text">
-      <p class="kicker">Control Center</p>
-      <h3 class="disp">One button away.</h3>
-      <p>Press the controller's home button for downloads, notifications and power, from anywhere in SwarmPlay.</p>
+      <p class="kicker">Create and Media</p>
+      <h3 class="disp">Keep the moment.</h3>
+      <p>Take a screenshot, record, or save the last minutes you just played, all from Create. Recordings are encoded on the graphics card, so your game keeps its speed. Media, next to Games on Home, has your latest captures and the Media Gallery.</p>
     </div>
-    <button class="shot" type="button" data-zoom aria-label="Enlarge: the Control Center">
-      <img src="assets/shots/control-center.webp" width="1600" height="900" loading="lazy" alt="The Control Center at the bottom of the screen: Downloads and Notifications cards, and Store, Settings, Controls and Quit buttons.">
+    <button class="shot" type="button" data-zoom aria-label="Enlarge: Media on Home">
+      <img src="assets/shots/media.webp" width="1600" height="900" loading="lazy" alt="Home's Media tab: the Media Gallery tile, a row of captures from Hades II, Hollow Knight Silksong, Celeste and Cyberpunk 2077, and a capture filling the background.">
     </button>
   </article>
 
   <article class="feature reveal">
     <div class="f-text">
-      <p class="kicker">You</p>
-      <h3 class="disp">Everyone gets their own.</h3>
-      <p>Press your picture for your profile: what you're playing, your hours, and a quick way to switch user, open your screenshots or turn off.</p>
+      <p class="kicker">Game Library</p>
+      <h3 class="disp">PS5, PS4 and PC, in one place.</h3>
+      <p>What's installed and your collection, each in its own tab, sorted and filtered from one panel. PS5 games run on KytyPS5 and PS4 games on shadPS4, which SwarmPlay installs and keeps up to date for you. PC games run natively, or with Wine and Proton.</p>
     </div>
-    <button class="shot" type="button" data-zoom aria-label="Enlarge: the profile card">
-      <img src="assets/shots/profile.webp" width="1600" height="900" loading="lazy" alt="The profile card at the top right of Home: the player's picture and name, Online, 10 games, and Profile, Switch user, Media gallery and Power.">
+    <button class="shot" type="button" data-zoom aria-label="Enlarge: the Game Library">
+      <img src="assets/shots/game-library.webp" width="1600" height="900" loading="lazy" alt="The Game Library on Installed: covers of Hades II, Cyberpunk 2077, Baldur's Gate 3, Hollow Knight Silksong, Stardew Valley, Celeste, Balatro, Dead Cells, Outer Wilds and Terraria.">
+    </button>
+  </article>
+
+  <article class="feature flip reveal">
+    <div class="f-text">
+      <p class="kicker">Store</p>
+      <h3 class="disp">Something new every day.</h3>
+      <p>Discover opens on a featured carousel, with rows by theme under it, and the catalog is refreshed daily. Repacks install like a disc: SwarmPlay checks for room first, keeps their installers off the screen and sets up Visual C++ quietly.</p>
+    </div>
+    <button class="shot wide" type="button" data-zoom aria-label="Enlarge: the Store">
+      <img src="assets/shots/store.webp" width="1600" height="508" loading="lazy" alt="The Store's Discover tab: a featured game across the top, John Carpenter's Toxic Commando, with View in the Game Hub.">
+    </button>
+  </article>
+
+  <article class="feature reveal">
+    <div class="f-text">
+      <p class="kicker">Control Center</p>
+      <h3 class="disp">One button away.</h3>
+      <p>Tap the home button for a strip of cards: notifications, downloads, sound, controller and network, with Home, Store, Media, Settings and Quit under them. Hold it to go straight Home.</p>
+    </div>
+    <button class="shot" type="button" data-zoom aria-label="Enlarge: the Control Center">
+      <img src="assets/shots/control-center.webp" width="1600" height="900" loading="lazy" alt="The Control Center at the bottom of the screen: Notifications, Downloads, Sound and Network cards, and Home, Store, Media, Settings, Controls and Quit buttons.">
     </button>
   </article>
 
@@ -145,10 +167,10 @@
     <div class="f-text">
       <p class="kicker">Settings</p>
       <h3 class="disp">Settings you already know.</h3>
-      <p>Sound, storage for each drive, theme and notifications, laid out like a console's. Add a drive, move games between drives or delete them, all with a controller.</p>
+      <p>Sections laid out like a console's, from Storage and Sound to Remote play and Accessibility. Every row shows its value and a short line of help, and anything you type, you type with the controller.</p>
     </div>
-    <button class="shot" type="button" data-zoom aria-label="Enlarge: Settings, Storage">
-      <img src="assets/shots/settings-storage.webp" width="1600" height="900" loading="lazy" alt="Settings, Storage: a drive's size and free space, split into games, downloads, media and other.">
+    <button class="shot" type="button" data-zoom aria-label="Enlarge: Settings">
+      <img src="assets/shots/settings.webp" width="1600" height="900" loading="lazy" alt="Settings: a grid of sections, Games, Storage, Downloads, Screen and video, Sound, Controllers, Overlay and captures, Remote play, Notifications, Theme, Accessibility, Users, System and Advanced.">
     </button>
   </article>
 
@@ -156,22 +178,37 @@
     <div class="card reveal">
       <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 8h9a4.5 4.5 0 0 1 4.4 5.4l-.8 3.9a2.3 2.3 0 0 1-4 .9L14.3 16H9.7l-1.8 2.2a2.3 2.3 0 0 1-4-.9l-.8-3.9A4.5 4.5 0 0 1 7.5 8z"/><path d="M8 11v3M6.5 12.5h3"/><circle cx="16" cy="11.5" r=".6" fill="currentColor"/><circle cx="17.5" cy="13.3" r=".6" fill="currentColor"/></svg>
       <h3>Any controller</h3>
-      <p>DualSense, DualShock 4, Xbox and others, over Bluetooth or USB. In Windows games a DualShock works as an Xbox controller.</p>
+      <p>DualSense, DualShock 4, Xbox and others, over Bluetooth or USB. PlayStation controllers keep their own buttons in Windows games.</p>
     </div>
     <div class="card reveal">
-      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.6-4.5M4 4v3h3M4 13a8 8 0 0 0 14.6 4.5M20 20v-3h-3"/></svg>
-      <h3>Up to date by itself</h3>
-      <p>SwarmPlay tells you when a new version is out and updates in place. Its emulators update too, without touching your saves.</p>
+      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.5" r="1.6"/><path d="M5 8.5l7 1.5 7-1.5M12 10v4.5M12 14.5l-3 6M12 14.5l3 6"/></svg>
+      <h3>Accessibility</h3>
+      <p>Reduce motion, larger text and a bigger focus highlight, in Settings → Accessibility.</p>
+    </div>
+    <div class="card reveal">
+      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>
+      <h3>Sounds like a console</h3>
+      <p>A start-up chime, a sound for every move and calm music on Home that fades out when a game starts.</p>
     </div>
     <div class="card reveal">
       <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.5a2 2 0 0 0 4 0"/></svg>
       <h3>Notifications</h3>
-      <p>When a download finishes, a game is ready or space runs low. Keep them all in one list, or turn on Do not disturb.</p>
+      <p>When a download finishes, a game is ready or space runs low, they slide in and stack. Keep them in one list, or turn on Do not disturb.</p>
+    </div>
+    <div class="card reveal">
+      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18a9 9 0 0 1 18 0"/><path d="M12 18l4-6"/><circle cx="12" cy="18" r="1" fill="currentColor"/></svg>
+      <h3>Frame rate</h3>
+      <p>FPS over your games, from a simple number to frame times, temperatures and load, switched from the in-game panel.</p>
+    </div>
+    <div class="card reveal">
+      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.6-4.5M4 4v3h3M4 13a8 8 0 0 0 14.6 4.5M20 20v-3h-3"/></svg>
+      <h3>Up to date by itself</h3>
+      <p>A new version shows up in the top bar and installs in place. Its emulators update too, without touching your saves.</p>
     </div>
     <div class="card reveal">
       <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.7-.8 1.7-1.6 0-1-.8-1.4-.8-2.3 0-.9.7-1.6 1.6-1.6H16a5 5 0 0 0 5-5C21 6.4 17 3 12 3z"/><circle cx="7.5" cy="11" r="1" fill="currentColor"/><circle cx="10" cy="7" r="1" fill="currentColor"/><circle cx="15" cy="7.5" r="1" fill="currentColor"/></svg>
       <h3>Your look</h3>
-      <p>Pick a wallpaper and an accent colour. A game's own art always shows behind it.</p>
+      <p>Pick a wallpaper and an accent colour for each user. A game's own art always shows behind it.</p>
     </div>
     <div class="card reveal">
       <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
@@ -186,19 +223,61 @@
   </div>
 </section>
 
+<section class="wrap link" id="link" aria-labelledby="link-title">
+  <header class="sec-head reveal">
+    <p class="kicker">Remote play</p>
+    <h2 class="disp" id="link-title">Play on your phone.</h2>
+    <p class="lead">Remote play is built in. Turn it on and your PC streams SwarmPlay to your phone, at home and away.</p>
+  </header>
+
+  <article class="feature reveal">
+    <div class="f-text">
+      <p class="kicker">Settings → Remote play</p>
+      <h3 class="disp">One switch.</h3>
+      <p>SwarmPlay sets up Sunshine, the streaming part, and keeps it running. When a phone asks to pair, type the PIN it shows with your controller. Turn on Play outside home and it goes through Tailscale, a private network between your devices: a phone paired at home switches to it by itself, with no ports to open on your router.</p>
+    </div>
+    <button class="shot" type="button" data-zoom aria-label="Enlarge: Settings, Remote play">
+      <img src="assets/shots/remote.webp" width="1600" height="900" loading="lazy" alt="Settings, Remote play: Ready for remote play, paired devices, Play outside home and This PC on Tailscale.">
+    </button>
+  </article>
+
+  <article class="feature flip reveal">
+    <div class="f-text">
+      <p class="kicker">While you play</p>
+      <h3 class="disp">The PC knows.</h3>
+      <p>At home, your phone can turn the PC on when it's on a wired connection. While a device is streaming, SwarmPlay says so, and the Control Center can end it.</p>
+    </div>
+    <button class="shot" type="button" data-zoom aria-label="Enlarge: remote play in the Control Center">
+      <img src="assets/shots/cc-remote.webp" width="1600" height="900" loading="lazy" alt="The Control Center with a Remote play card first: iPhone, End remote play.">
+    </button>
+  </article>
+
+  <div class="apps">
+    <div class="card reveal">
+      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.4"/><path d="M11 18.5h2"/></svg>
+      <h3>iPhone: SwarmPlay Link</h3>
+      <p>Opens straight into SwarmPlay. It isn't on the App Store: get the <code>.ipa</code> from its <a href="https://github.com/swarmplayhq/swarmplay-link-ios/actions/workflows/ipa.yml" rel="noopener">latest build on GitHub</a> (signed in to GitHub) and install it yourself with a tool such as AltStore or Sideloadly.</p>
+    </div>
+    <div class="card reveal">
+      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="14" height="10" rx="1.6"/><path d="M6 18h6M9 14v4"/><rect x="17" y="8" width="5" height="12" rx="1.2"/><path d="M19.5 17.5h.01"/></svg>
+      <h3>Android, TVs and other PCs</h3>
+      <p>No SwarmPlay app for them yet. The free <a href="https://moonlight-stream.org" rel="noopener">Moonlight</a> app works today: pair it with your PC, then choose SwarmPlay.</p>
+    </div>
+    <div class="card reveal">
+      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+      <h3>Away from home</h3>
+      <p>Install the <a href="https://tailscale.com/download" rel="noopener">Tailscale</a> app on your phone and sign in. SwarmPlay signs the PC in with a QR code on the screen.</p>
+    </div>
+  </div>
+</section>
+
 <section class="wrap soon" id="soon" aria-labelledby="soon-title">
   <header class="sec-head reveal">
     <p class="kicker">Coming soon</p>
     <h2 class="disp" id="soon-title">Next on SwarmPlay.</h2>
-    <p class="lead">Two things we're building now.</p>
+    <p class="lead">What we're building now.</p>
   </header>
   <div class="soon-grid">
-    <div class="card soon-card reveal">
-      <span class="soon-badge">Coming soon</span>
-      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="14" height="10" rx="1.6"/><path d="M6 18h6M9 14v4"/><rect x="17" y="8" width="5" height="12" rx="1.2"/><path d="M19.5 17.5h.01"/></svg>
-      <h3>SwarmPlay Link</h3>
-      <p>Play your PC's games on your TV, phone and tablet: Android TV, Android, iPhone and iPad. One button opens SwarmPlay straight away, no desktop and no app list. A built-in private network lets you play away from home too, without opening ports on your router.</p>
-    </div>
     <div class="card soon-card reveal">
       <span class="soon-badge">Coming soon</span>
       <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="14" rx="2"/><path d="M8 21h8M12 17v4M9 10l2 2 4-4"/></svg>
@@ -240,6 +319,7 @@
     <ul class="needs reveal" aria-label="What your PC needs">
       <li><strong>64-bit Linux</strong> from 2022 on: Ubuntu 22.04, Debian 12, Fedora 36, Bazzite, Arch, SteamOS 3 or newer.</li>
       <li><strong>A graphics card with Vulkan drivers</strong>, for PS5 and PS4 games.</li>
+      <li><strong>Gamescope</strong> for the in-game panel. Bazzite and SteamOS already have it.</li>
       <li><strong>Your games.</strong> Add the folders where they are; SwarmPlay finds them.</li>
     </ul>
   </div>
@@ -265,8 +345,12 @@
       <p>SwarmPlay checks for a new version by itself, lets you know with a notification, and updates in place when you say so. Every version is on <a href="https://github.com/swarmplayhq/swarmplay/releases" rel="noopener">GitHub</a>.</p>
     </details>
     <details class="reveal">
+      <summary>Can I play on my phone?</summary>
+      <p>Yes. Turn on Settings → Remote play and pair your phone. On iPhone, SwarmPlay Link opens straight into SwarmPlay; you install it yourself, as it isn't on the App Store. On Android, TVs and other PCs, use the free Moonlight app. To play away from home, install Tailscale on the phone. <a href="#link">More about remote play</a>.</p>
+    </details>
+    <details class="reveal">
       <summary>How is it related to Azrak?</summary>
-      <p>SwarmPlay started as a fork of <a href="https://github.com/AzrakHQ/azrak-launcher" rel="noopener">Azrak Launcher</a>, with a console-style redesign and fixes for Fedora Atomic desktops. It keeps Azrak's folders, so switching keeps your games and settings.</p>
+      <p>SwarmPlay started from <a href="https://github.com/AzrakHQ/azrak-launcher" rel="noopener">Azrak Launcher</a> and is now its own project, with its own game catalog. Coming from Azrak? Its settings and data move to SwarmPlay's folders on the first start, so switching keeps your games and settings.</p>
     </details>
     <details class="reveal">
       <summary>Something doesn't work. Where do I ask?</summary>

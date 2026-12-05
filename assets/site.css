@@ -120,6 +120,7 @@ h3.disp { font-size: clamp(1.6rem, 3vw, 2.2rem); }
   transition: transform 0.5s var(--ease), box-shadow 0.4s var(--ease);
 }
 .shot img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.shot.wide img { aspect-ratio: auto; }
 .shot:hover { transform: translateY(-4px) scale(1.01); box-shadow: 0 0 0 2px var(--ink), 0 0 40px var(--glow), 0 30px 80px -20px rgba(0, 0, 0, 0.55); }
 
 /* Features */
@@ -138,14 +139,19 @@ h3.disp { font-size: clamp(1.6rem, 3vw, 2.2rem); }
 .card h3 { margin: 16px 0 8px; font-size: 1.12rem; }
 .card p { margin: 0; color: var(--mute); font-size: 0.97rem; }
 
-/* Install */
+/* Remote play */
+.link { padding-block: 40px 80px; }
+.apps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.js .apps .card:nth-child(2) { transition-delay: 0.08s; }
+.js .apps .card:nth-child(3) { transition-delay: 0.16s; }
+
 /* Coming soon */
-.soon { padding-bottom: 40px; }
-.soon-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.soon { padding-block: 40px; }
+.soon-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; max-width: 640px; margin-inline: auto; }
 .soon-card { position: relative; padding: 32px; }
 .soon-card h3 { font-size: 1.35rem; }
 .soon-badge { position: absolute; top: 22px; right: 22px; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 6px 10px; border-radius: 999px; color: var(--accent-ink); border: 1px solid currentColor; }
-@media (max-width: 760px) { .soon-grid { grid-template-columns: 1fr; } }
+/* Install */
 .get { padding-block: 110px; background: linear-gradient(180deg, transparent, var(--page-2) 50%, transparent); }
 .get-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 32px 56px; align-items: start; }
 .panel { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 22px; box-shadow: 0 30px 80px -30px rgba(0, 0, 0, 0.5); }
@@ -217,6 +223,7 @@ details[open] p { animation: fade-in 0.4s var(--ease); }
   .hero-shot .shot, .hero-shot .shot:hover { transform: none; }
   .needs { grid-column: auto; }
   .extras { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .apps { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 640px) {
   body { font-size: 16px; }
@@ -224,6 +231,7 @@ details[open] p { animation: fade-in 0.4s var(--ease); }
   .links a:not(:last-child) { display: none; }
   .nav { gap: 12px; }
   .home, .get, .faq { padding-block: 72px; }
+  .link { padding-block: 24px 56px; }
   .sec-head { margin-bottom: 48px; text-align: left; }
   .extras { grid-template-columns: minmax(0, 1fr); }
   .cmd { flex-direction: column; }
