@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SwarmPlay: your PC, like a console</title>
-<meta name="description" content="SwarmPlay is a console-style home screen for Linux. PS5, PS4 and PC games in one place, played from the sofa with a controller, or on your phone.">
+<meta name="description" content="SwarmPlay is a console-style home screen for Windows and Linux. PS5, PS4 and PC games in one place, played from the sofa with a controller, or on your phone.">
 <meta name="theme-color" content="#06102e">
 <link rel="canonical" href="https://swarmplayhq.github.io/">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SwarmPlay">
 <meta property="og:title" content="SwarmPlay: your PC, like a console">
-<meta property="og:description" content="PS5, PS4 and PC games on Linux, from the sofa with a controller, or on your phone.">
+<meta property="og:description" content="PS5, PS4 and PC games on Windows and Linux, from the sofa with a controller, or on your phone.">
 <meta property="og:url" content="https://swarmplayhq.github.io/">
 <meta property="og:image" content="https://swarmplayhq.github.io/assets/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@
 <section class="hero" id="top">
   <div class="wrap hero-grid">
     <div class="hero-text">
-      <p class="kicker reveal">For Linux</p>
+      <p class="kicker reveal">For Windows and Linux</p>
       <h1 class="disp reveal">Your PC,<br>like a console.</h1>
       <p class="lead reveal">SwarmPlay is a home screen for your games. PS5, PS4 and PC games in one place, each with its own art and trailer, played from the sofa with a controller, or on your phone.</p>
       <div class="cta reveal">
@@ -69,7 +69,7 @@
           Source code
         </a>
       </div>
-      <p class="meta reveal">Version <span data-version>1.51.0</span> · <a href="https://github.com/swarmplayhq/swarmplay/releases" rel="noopener">what's new</a></p>
+      <p class="meta reveal">Version <span data-version>1.53.3</span> · <a href="https://github.com/swarmplayhq/swarmplay/releases" rel="noopener">what's new</a></p>
     </div>
     <figure class="hero-shot reveal">
       <button class="shot" type="button" data-zoom aria-label="Enlarge: the Home screen">
@@ -112,7 +112,7 @@
     <div class="f-text">
       <p class="kicker">In game</p>
       <h3 class="disp">Press PS in any game.</h3>
-      <p>Press Play and the game's art fills the screen while it starts. Games play full screen in Gamescope, and the PS button brings up a console's panel over them: back to the game, close it, notifications, sound, microphone and an FPS counter.</p>
+      <p>Press Play and the game's art fills the screen while it starts. Games play full screen in Gamescope, and the PS button brings up a console's panel over them: back to the game, close it, notifications, sound, microphone and an FPS counter. On Linux; not on Windows yet.</p>
     </div>
     <button class="shot" type="button" data-zoom aria-label="Enlarge: the in-game panel">
       <img src="assets/shots/overlay.webp" width="1600" height="900" loading="lazy" alt="Hades II in play, with SwarmPlay's panel at the bottom: Back to game, Close game, Activity, Downloads and Create cards, and Home, Notifications, Sound, Microphone, FPS, Settings and Power buttons.">
@@ -227,7 +227,7 @@
   <header class="sec-head reveal">
     <p class="kicker">Remote play</p>
     <h2 class="disp" id="link-title">Play on your phone.</h2>
-    <p class="lead">Remote play is built in. Turn it on and your PC streams SwarmPlay to your phone, at home and away.</p>
+    <p class="lead">Remote play is built in. Turn it on and your PC streams SwarmPlay to your phone, at home and away. It needs SwarmPlay on Linux for now; Windows doesn't have it yet.</p>
   </header>
 
   <article class="feature reveal">
@@ -292,34 +292,38 @@
     <header class="reveal">
       <p class="kicker">Install</p>
       <h2 class="disp" id="get-title">Ready in a minute.</h2>
-      <p class="lead">Open a terminal and run one line. SwarmPlay then shows up in your app menu.</p>
+      <p class="lead">Run the installer on Windows, or one line in a terminal on Linux. SwarmPlay then shows up in your Start or app menu.</p>
     </header>
 
     <div class="panel reveal">
-      <div class="tabs" role="tablist" aria-label="How to install">
-        <button type="button" role="tab" id="tab-cmd" aria-controls="panel-cmd" aria-selected="true">One command</button>
-        <button type="button" role="tab" id="tab-file" aria-controls="panel-file" aria-selected="false" tabindex="-1">Download the file</button>
+      <div class="tabs" role="tablist" aria-label="Your system">
+        <button type="button" role="tab" id="tab-windows" data-os="windows" aria-controls="panel-windows" aria-selected="false" tabindex="-1">Windows</button>
+        <button type="button" role="tab" id="tab-linux" data-os="linux" aria-controls="panel-linux" aria-selected="true">Linux</button>
       </div>
-      <div class="tab-panel" id="panel-cmd" role="tabpanel" aria-labelledby="tab-cmd">
+      <div class="tab-panel" id="panel-windows" role="tabpanel" aria-labelledby="tab-windows" hidden>
+        <a class="btn btn-white" href="https://github.com/swarmplayhq/swarmplay/releases/latest/download/SwarmPlay-Setup-x86_64.exe">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+          Download for Windows
+        </a>
+        <p class="small">Run the installer and choose the folder. No administrator rights needed. It isn't signed yet, so Windows may say it protected your PC: choose <strong>More info → Run anyway</strong>.</p>
+        <p class="small">Rather not install it? Get the <a href="https://github.com/swarmplayhq/swarmplay/releases/latest/download/swarmplay-windows-x86_64.zip">portable zip</a>, unpack it outside <code>Program Files</code> and run <code>swarmplay.exe</code>.</p>
+        <p class="small">Not on Windows yet: the in-game panel, remote play and installing PS4 PKG files.</p>
+      </div>
+      <div class="tab-panel" id="panel-linux" role="tabpanel" aria-labelledby="tab-linux">
         <div class="cmd">
           <code tabindex="0" aria-label="Install command"><span class="p">$ </span><span data-command>curl -fsSL https://github.com/swarmplayhq/swarmplay/releases/latest/download/swarmplay-linux-x86_64.tar.gz | tar xz &amp;&amp; ./swarmplay-linux-x86_64/install.sh</span></code>
           <button class="copy" type="button" data-copy>Copy</button>
         </div>
         <p class="small">It downloads the latest version, puts it in <code>~/.local/bin</code> and adds it to the app menu. No root password needed.</p>
-      </div>
-      <div class="tab-panel" id="panel-file" role="tabpanel" aria-labelledby="tab-file" hidden>
-        <a class="btn btn-white" href="https://github.com/swarmplayhq/swarmplay/releases/latest/download/swarmplay-linux-x86_64.tar.gz">
-          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
-          swarmplay-linux-x86_64.tar.gz
-        </a>
-        <p class="small">Unpack it and run <code>install.sh</code> in the folder. To remove SwarmPlay later, run <code>install.sh --uninstall</code>; your settings stay.</p>
+        <p class="small">Or download <a href="https://github.com/swarmplayhq/swarmplay/releases/latest/download/swarmplay-linux-x86_64.tar.gz">swarmplay-linux-x86_64.tar.gz</a>, unpack it and run <code>install.sh</code> in the folder. To remove SwarmPlay later, run <code>install.sh --uninstall</code>; your settings stay.</p>
       </div>
     </div>
 
     <ul class="needs reveal" aria-label="What your PC needs">
-      <li><strong>64-bit Linux</strong> from 2022 on: Ubuntu 22.04, Debian 12, Fedora 36, Bazzite, Arch, SteamOS 3 or newer.</li>
+      <li><strong>Windows 10 or 11</strong>, 64-bit.</li>
+      <li><strong>Or 64-bit Linux</strong> from 2022 on: Ubuntu 22.04, Debian 12, Fedora 36, Bazzite, Arch, SteamOS 3 or newer.</li>
       <li><strong>A graphics card with Vulkan drivers</strong>, for PS5 and PS4 games.</li>
-      <li><strong>Gamescope</strong> for the in-game panel. Bazzite and SteamOS already have it.</li>
+      <li><strong>Gamescope</strong>, on Linux, for the in-game panel. Bazzite and SteamOS already have it.</li>
       <li><strong>Your games.</strong> Add the folders where they are; SwarmPlay finds them.</li>
     </ul>
   </div>
@@ -346,7 +350,7 @@
     </details>
     <details class="reveal">
       <summary>Can I play on my phone?</summary>
-      <p>Yes. Turn on Settings → Remote play and pair your phone. On iPhone, SwarmPlay Link opens straight into SwarmPlay; you install it yourself, as it isn't on the App Store. On Android, TVs and other PCs, use the free Moonlight app. To play away from home, install Tailscale on the phone. <a href="#link">More about remote play</a>.</p>
+      <p>Yes, if your PC runs Linux; remote play isn't on Windows yet. Turn on Settings → Remote play and pair your phone. On iPhone, SwarmPlay Link opens straight into SwarmPlay; you install it yourself, as it isn't on the App Store. On Android, TVs and other PCs, use the free Moonlight app. To play away from home, install Tailscale on the phone. <a href="#link">More about remote play</a>.</p>
     </details>
     <details class="reveal">
       <summary>How is it related to Azrak?</summary>

@@ -48,6 +48,10 @@
     });
   });
 
+  // Visitors on Windows start on its tab; everyone else on Linux's.
+  var windowsTab = document.querySelector('[role="tab"][data-os="windows"]');
+  if (windowsTab && /Windows NT/.test(navigator.userAgent)) select(windowsTab);
+
   // Copy the install command.
   var copy = document.querySelector("[data-copy]");
   var command = document.querySelector("[data-command]");
